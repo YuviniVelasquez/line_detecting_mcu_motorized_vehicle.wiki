@@ -4,7 +4,7 @@
 <table>
   <tr>
     <td><img src="https://github.com/YuviniVelasquez/line_detecting_mcu_motorized_vehicle/blob/main/images/IMG_5400.jpg" width=450></td>
-    <td><img src="images/IMG_5403.jpg" width=450 ></td>
+    <td><img src="https://github.com/YuviniVelasquez/line_detecting_mcu_motorized_vehicle/blob/main/images/IMG_5403.jpg" width=450 ></td>
   </tr>
   <tr style="text-align:center">
     <td>Front View of Line Detecting Car</td>
@@ -89,43 +89,43 @@ The project was commissioned in Fall 2019. It was to be completed within 14 week
 ## 3. Overview <a name="overview"></a>
 The vehicle consists of a 4 AA battery power supply, a control board with power circuit, two H-bridges that switch the direction of supplied voltage and allows for left and right motors, the MSP-EXP430FR2355 FRAM board, an IR emitter and IR detector, and an LCD display.
 
-<div style="text-align:center"><img src="images/overview.jpg"/></div>
+<div style="text-align:center"><img src="https://github.com/YuviniVelasquez/line_detecting_mcu_motorized_vehicle/blob/main/images/overview.jpg"/></div>
 <div style="text-align:center">Overview Block Diagram</div>
 
 ###    1. Power System <a name="powersystem31"></a>
 The power system consists of 4 AA batteries, the control board, and a switch. The control board limits the voltage supplied to the FRAM board to ~3.3V and the switch allows the control board to be turned on or off when using battery power.
 
-<div style="text-align:center"><img src="images/power31.jpg"/></div>
+<div style="text-align:center"><img src="https://github.com/YuviniVelasquez/line_detecting_mcu_motorized_vehicle/blob/main/images/power31.jpg"/></div>
 <div style="text-align:center">Power System Block Diagram</div>
 
 ### 2. Motors <a name="motors32"></a>
 The two H-bridges contain FETs which act as switches. These switches open to supply a positive or negative voltage to the motors via J43 and J21, driving the motors forward or backwards.
 
-<div style="text-align:center"><img src="images/motors32.jpg"/></div>
+<div style="text-align:center"><img src="https://github.com/YuviniVelasquez/line_detecting_mcu_motorized_vehicle/blob/main/images/motors32.jpg"/></div>
 <div style="text-align:center">H-bridge Motor Control Block Diagram</div>
 
 ### 3. User Interface <a name="userinterface33"></a>
 The user interface consists of the FRAM and control boards. The FRAM board has a USB input for coding and debugging and two switches that serve as inputs. A Thumbwheel that will aid as menu selection mechanism. It also has LEDs that can be configured to give feedback to the user. The LCD is a part of the control board and can also provide feedback.
 
-<div style="text-align:center"><img src="images/user33.jpg"/></div>
+<div style="text-align:center"><img src="https://github.com/YuviniVelasquez/line_detecting_mcu_motorized_vehicle/blob/main/images/user33.jpg"/></div>
 <div style="text-align:center">User Interface Block Diagram</div>
 
 ### 4. IR Emitter and Detector <a name="irdetector34"></a>
 One method that the car will be controlled is through an IR Emitter and Detector System. This system will emit an IR light that will bounce on the floor and be received by the IR detectors. This value is dependent on the bouncing properties of IR light on the black and white color of materials. Once the system has received such value, it will be converted to digital through an ADC converter, then use in the car guiding system.
 
-<div style="text-align:center"><img src="images/ir34.jpg"/></div>
+<div style="text-align:center"><img src="https://github.com/YuviniVelasquez/line_detecting_mcu_motorized_vehicle/blob/main/images/ir34.jpg"/></div>
 <div style="text-align:center">IR Emitter and Detector Block Diagram</div>
 
 ### 5. Serial Communication Pins <a name="scp35"></a>
 The communication between the control board and external devices will be done through serial port pins. This communication can be done through a cable connected to specific pins or with IoT.
 
-<div style="text-align:center"><img src="images/scp35.jpg"/></div>
+<div style="text-align:center"><img src="https://github.com/YuviniVelasquez/line_detecting_mcu_motorized_vehicle/blob/main/images/scp35.jpg"/></div>
 <div style="text-align:center">Serial Communication Pins Block Diagram</div>
 
 ### 6. IOT Module <a name="iotmodule36"></a>
 An IOT module is implemented to communicate and control the vehicle wirelessly. The IOT will be reset and setup accordingly at the start of every vehicle run. Additionally, the IOT will communicate to the control board the IP address assigned and the control board will process and display this IP. The IOT will receive a string of characters from a wireless network and will transmit it to the control board. The control board will parse the string and apply commands according to the parsed information.
 
-<div style="text-align:center"><img src="images/iot36.jpg"/></div>
+<div style="text-align:center"><img src="https://github.com/YuviniVelasquez/line_detecting_mcu_motorized_vehicle/blob/main/images/iot36.jpg"/></div>
 <div style="text-align:center">IOT Module Block Diagram</div>
 
 ## 4. Hardware <a name="hardware"></a>
@@ -133,7 +133,7 @@ An IOT module is implemented to communicate and control the vehicle wirelessly. 
 ### 1. Power System <a name="powersystem41"></a>
 The schematics for the power system and an image of the power board are shown below. The batteries connect to node J0, which is connected to a switch, and to ground. The switch connects the batteries to the circuit when it is on and disconnects them when it is off. There is a diode, D2, connected between C7 and C12. This diode is a safety net incase the batteries are connected with terminals switched. It prevents power from being supplied to the circuit unless the batteries are connected properly.
 
-<div style="text-align:center"><img src="images/powersystem41.jpg"/></div>
+<div style="text-align:center"><img src="https://github.com/YuviniVelasquez/line_detecting_mcu_motorized_vehicle/blob/main/images/powersystem41.jpg"/></div>
 <div style="text-align:center">Power System Schematic</div>
 
 ### 2. Motors <a name="motors42"></a>
@@ -143,35 +143,35 @@ Changing L_REVERSE to a high output turns on the following FETs: Q31 and Q32. Tu
 
 **NOTE:** Never turn L_FORWARD and L_REVERSE on at the same time, this will destroy the motors. The same caution should be observed with R_FORWARD and R_REVERSE as well.  The time delay “Tau” can be determined by measuring the time for the current to sufficiently slow.  If the motor is in forward motion, once the forward pin has been turned off measure the time it takes for the current through J43 to dissipate to zero.
 
-<div style="text-align:center"><img src="images/motors42.jpg"/></div>
+<div style="text-align:center"><img src="https://github.com/YuviniVelasquez/line_detecting_mcu_motorized_vehicle/blob/main/images/motors42.jpg"/></div>
 <div style="text-align:center">Left side H-Bridge Schematic</div>
 
-<div style="text-align:center"><img src="images/motorsr42.jpg"/></div>
+<div style="text-align:center"><img src="https://github.com/YuviniVelasquez/line_detecting_mcu_motorized_vehicle/blob/main/images/motorsr42.jpg"/></div>
 <div style="text-align:center">Right side H-Bridge Schematic</div>
 
 ### 3. User Interface <a name="userinterface43"></a>
 ### - LCD <a name="lcd43"></a>
 The figure below details the schematics for the LCD circuit. Power is supplied to the LCD display by node PWR3_3. The node LCD_BACKLITE is connected to a FET, Q50 that acts as a switch. When LCD_BACKLITE is high, the FET is enabled and the circuit to the backlight is completed, which turns on the backlight. When LCD_BACKLITE is low, the circuit is incomplete, and the backlight is off. 
 
-<div style="text-align:center"><img src="images/lcd43.jpg"/></div>
+<div style="text-align:center"><img src="https://github.com/YuviniVelasquez/line_detecting_mcu_motorized_vehicle/blob/main/images/lcd43.jpg"/></div>
 <div style="text-align:center">LCD Schematic</div>
 
 ### 4. IR Emitter and Detector <a name="irdetector44"></a>
 The schematic for the infrared emitter and detector is shown in the figure below. D3 is the emitter diode. DQ1 and DQ2 are the detectors. The emitter is connected to the board through an NFET. When the NFET receives a high value from the node IR_LED, it completes the emitter circuit, and turns on the emitter. The detectors are connected to the ADC with a pullup resistor. When a detector is not receiving any IR signals, the IR sensitive materials within the detector are very resistive. This results in the voltage read by the ADC being close to the voltage provided by the pullup resistor. When a detector is receiving IR signals, the IR sensitive materials become less resistive. This results in the voltage read by the ADC being pulled towards ground. These phenomena allow detection between black and white surfaces. Black absorbs most forms of light, and white reflects most forms. This means that when the IR Emitter is on, and the detectors are angled correctly, the ADC should read a high value when the detectors are over a black surface, and low values when the detectors are over a white surface.
 
-<div style="text-align:center"><img src="images/ir44.jpg"/></div>
+<div style="text-align:center"><img src="https://github.com/YuviniVelasquez/line_detecting_mcu_motorized_vehicle/blob/main/images/ir44.jpg"/></div>
 <div style="text-align:center">IR Emitter and Detector Schematic</div>
 
 ### 5. Serial Communication Pins <a name="scp45"></a>
 The serial communication pins are located on J1, J14, and J17. J1 has the UCA0TXD and UCA0RXD pins, while J14 and J17 have the UCA1TXD and UCA1RXD pins. These pins are used to communicate with external devices such as an IOT module. The TXD pins are used to transmit signals and the RXD pins are used to receive signals. Both pins are interrupt enabled. The TXD pins will trigger an interrupt when the UCAxTXBUF register is empty and ready to receive a new character to transmit. The RXD pins will trigger an interrupt when a character has been received and is ready to be read from the UCAxRXBUF register.
 
-<div style="text-align:center"><img src="images/serial45.jpg"/></div>
+<div style="text-align:center"><img src="https://github.com/YuviniVelasquez/line_detecting_mcu_motorized_vehicle/blob/main/images/serial45.jpg"/></div>
 <div style="text-align:center">Port Pin Schematic</div>
 
 ### 6. IOT Module <a name="iotmodule46"></a>
 The IOT module connects to the control board via J61. Communications between the IOT device and the MSP430 occur utilizing the UCA0TXD and UCA0RXD serial communication pins. In order to communicate with the IOT, it must undergo a hardware reset. This is done by setting the IOT_RESET pin low for at least 100 milliseconds, and then setting it high. After that, commands can be sent to the IOT via the UCA0TXD pin. With the programming installed on the IOT module, it will communicate with a baud rate of 115200 after a factory reset. The pins PROGRAM_SELECT and PROGRAM_MODE are used when programming the IOT module. The diodes D61 and D62 can be turned on by activating the corresponding pins IOT_LINK and IOT_RUN. These pins are activated by sending specific commands to the IOT module.  Some helpful commands after the reset are: “AT+WKEEPALIVE=5”, this sends an “I’m still here don’t disconnect me” message to the network router to ensure disassociation events are eliminated.  “AT+NSTAT” this will reply with all of the network specifics like the SSID and the IP address.
 
-<div style="text-align:center"><img src="images/iot46.jpg"/></div>
+<div style="text-align:center"><img src="https://github.com/YuviniVelasquez/line_detecting_mcu_motorized_vehicle/blob/main/images/iot46.jpg"/></div>
 <div style="text-align:center">IOT Module Circuit Schematic</div>
 
 ## 5. Power Analysis <a name="poweranalysis"></a>
@@ -185,25 +185,25 @@ From our testing, we determined that the system can operate fully, i.e. motor co
 When testing the power system, we supplied 4.5V to the board. Using an oscilloscope, we measured the voltage across two nodes, J12 and GND, and verified that the board was limiting the power being supplied to ~3.3V. 
 The process was recreated using an Analog Discovery to emulate a power supply and oscilloscope. This can be seen in the figures below. Notice the voltage being measured at node J12 in Figure 63 is 3.3235V.
 
-<div style="text-align:center"><img src="images/power61.jpg"/></div>
+<div style="text-align:center"><img src="https://github.com/YuviniVelasquez/line_detecting_mcu_motorized_vehicle/blob/main/images/power61.jpg"/></div>
 <div style="text-align:center">Power System Test Setup</div>
 
-<div style="text-align:center"><img src="images/power612.jpg"/></div>
+<div style="text-align:center"><img src="https://github.com/YuviniVelasquez/line_detecting_mcu_motorized_vehicle/blob/main/images/power612.jpg"/></div>
 <div style="text-align:center">Analog Discovery Output</div>
 
 ### - Battery Supply Power Fix <a name="batterysupply61"></a>
 Due to an unforeseen issue with the battery powered voltage regulation circuit, the car had issues running with the battery pack.  The issue originated when the forward motion NFETs were switched off after running the motors.  The inductive load and the EMF of the motors caused the voltage of the net between the motors and the NFETs to become substantially low with respect to ground.  When the NFETs were switched back on, the current inrush due to the substantially low voltage nets would cause the LT1935 switching power regulator chip to shut down.  This was causing the students to have to “jump start” their cars from the USB ezFET connection to ensure expected operation of the vehicle.  The instructor Jim Carlson was able to diagnose and fix the issue by adding a 20k ohm resistor across the 5.0-volt pins of the power board, thus resolving the current inrush and power supply shutdown issue.  The two nets should be connected as they are the same voltage, but the trace was erroneously omitted when the board traces were designed.
 
-<div style="text-align:center"><img src="images/batterysupply611.jpg"/></div>
+<div style="text-align:center"><img src="https://github.com/YuviniVelasquez/line_detecting_mcu_motorized_vehicle/blob/main/images/batterysupply611.jpg"/></div>
 <div style="text-align:center">Image of 20k Ohm Resistor Bridging the 5.0 V pins</div>
 
 ### 2. LCD Display/Switches <a name="lcddisplay62"></a>
 After installing the LCD to the control board, we ran precompiled code that wrote characters to the display. The switches on the FRAM board, SW1 and SW2, were also checked. When one switch was pressed, the characters on the display changed and when the other switch was pressed, the display would revert to the original state.
 
-<div style="text-align:center"><img src="images/lcd62.jpg"/></div>
+<div style="text-align:center"><img src="https://github.com/YuviniVelasquez/line_detecting_mcu_motorized_vehicle/blob/main/images/lcd62.jpg"/></div>
 <div style="text-align:center">LCD on startup and after pressing SW1</div>
 
-<div style="text-align:center"><img src="images/lcd622.jpg"/></div>
+<div style="text-align:center"><img src="https://github.com/YuviniVelasquez/line_detecting_mcu_motorized_vehicle/blob/main/images/lcd622.jpg"/></div>
 <div style="text-align:center">LCD after pressing SW2</div>
 
 ### 3. Motor Control <a name="motorcontrol63"></a>
@@ -215,7 +215,7 @@ Once forward motor control was successfully, six more FETs were installed to com
 
 If voltages for each motor are both incorrect and different from each other, the problem likely lies in the port configurations for port 6 on the MSP430. If the voltages are the same but still incorrect, then it is likely a hardware issue like a short or a cold solder joint somewhere on the H-Bridge board.
 
-<div style="text-align:center"><img src="images/motorcontrol63.jpg"/></div>
+<div style="text-align:center"><img src="https://github.com/YuviniVelasquez/line_detecting_mcu_motorized_vehicle/blob/main/images/motorcontrol63.jpg"/></div>
 <div style="text-align:center">Testing Nodes for Motor Control</div>
 
 ### 4. Shape Code <a name="shapecode64"></a>
@@ -231,10 +231,10 @@ Additional caveats of the project that were not graded:
 - Implement button and debounce interrupt service routines
 
 The figures below show a photograph of the 36”x36” test board and a photograph of a car mid-run of a circle shape.
-<div style="text-align:center"><img src="images/shapecodecircle64.jpg"/></div>
+<div style="text-align:center"><img src="https://github.com/YuviniVelasquez/line_detecting_mcu_motorized_vehicle/blob/main/images/shapecodecircle64.jpg"/></div>
 <div style="text-align:center">36" x 36" Test Board</div>
 
-<div style="text-align:center"><img src="images/shapecodecircle642.jpg"/></div>
+<div style="text-align:center"><img src="https://github.com/YuviniVelasquez/line_detecting_mcu_motorized_vehicle/blob/main/images/shapecodecircle642.jpg"/></div>
 <div style="text-align:center">Mid-Run of a Circle Routine</div>
 
 ### 5. Line Detection <a name="linedetection65"></a>
@@ -252,13 +252,13 @@ The entire test can be broken down as:
 
 This process is shown in the pictures below. The test board is on the right.
 
-<div style="text-align:center"><img src="images/transmitting66.jpg"/></div>
+<div style="text-align:center"><img src="https://github.com/YuviniVelasquez/line_detecting_mcu_motorized_vehicle/blob/main/images/transmitting66.jpg"/></div>
 <div style="text-align:center">Waiting for a Command</div>
 
-<div style="text-align:center"><img src="images/transmitting662.jpg"/></div>
+<div style="text-align:center"><img src="https://github.com/YuviniVelasquez/line_detecting_mcu_motorized_vehicle/blob/main/images/transmitting662.jpg"/></div>
 <div style="text-align:center">Command Received</div>
 
-<div style="text-align:center"><img src="images/transmitting663.jpg"/></div>
+<div style="text-align:center"><img src="https://github.com/YuviniVelasquez/line_detecting_mcu_motorized_vehicle/blob/main/images/transmitting663.jpg"/></div>
 <div style="text-align:center">Command Transmitted</div>
 
 ### 7. Movement Using IOT Commands <a name="iotcommand67"></a>
@@ -283,7 +283,7 @@ The final test for the Unmanned Motorized Vehicle was to navigate a course utili
 - It must be able to receive an exit command from a remote device.
 - It must successfully exit the course and stop.
 
-<div style="text-align:center"><img src="images/course68.jpg"/></div>
+<div style="text-align:center"><img src="https://github.com/YuviniVelasquez/line_detecting_mcu_motorized_vehicle/blob/main/images/course68.jpg"/></div>
 <div style="text-align:center">Self-Guided Navigation Course</div>
 
 ## 7. Software <a name="software"></a>
@@ -322,65 +322,65 @@ The Black line course software is what will control the navigation system as to 
 ## 8. Flowchart <a name="flowchart"></a>
 ###    1. Main <a name="main81"></a>
 
-<div style="text-align:center"><img src="images/main81.jpg"/></div>
+<div style="text-align:center"><img src="https://github.com/YuviniVelasquez/line_detecting_mcu_motorized_vehicle/blob/main/images/main81.jpg"/></div>
 <div style="text-align:center">Main Flow Chart</div>
 
 ###    2. Initialization <a name="initialization82"></a>
 ###        - Timer Initialization <a name="timerinit82"></a>
 
-<div style="text-align:center"><img src="images/timerinit821.jpg"/></div>
+<div style="text-align:center"><img src="https://github.com/YuviniVelasquez/line_detecting_mcu_motorized_vehicle/blob/main/images/timerinit821.jpg"/></div>
 <div style="text-align:center">Timer Initialization Flow Chart</div>
 
 ###        - Port Initialization <a name="portinit82"></a>
 
-<div style="text-align:center"><img src="images/portinit822.jpg"/></div>
+<div style="text-align:center"><img src="https://github.com/YuviniVelasquez/line_detecting_mcu_motorized_vehicle/blob/main/images/portinit822.jpg"/></div>
 <div style="text-align:center">Port Initialization Flow Chart</div>
 
 ###        - Serial Initialization <a name="serialinit82"></a>
 
-<div style="text-align:center"><img src="images/serialinit823.jpg"/></div>
+<div style="text-align:center"><img src="https://github.com/YuviniVelasquez/line_detecting_mcu_motorized_vehicle/blob/main/images/serialinit823.jpg"/></div>
 <div style="text-align:center">Serial Initialization Flow Chart</div>
 
 ###    3. Interrupts <a name="interrupts83"></a>
 
-<div style="text-align:center"><img src="images/interrupts83.jpg"/></div>
-<div style="text-align:center"><img src="images/interrupts832.jpg"/></div>
+<div style="text-align:center"><img src="https://github.com/YuviniVelasquez/line_detecting_mcu_motorized_vehicle/blob/main/images/interrupts83.jpg"/></div>
+<div style="text-align:center"><img src="https://github.com/YuviniVelasquez/line_detecting_mcu_motorized_vehicle/blob/main/images/interrupts832.jpg"/></div>
 <div style="text-align:center">Interrupt Flow Chart</div>
 
 
-<div style="text-align:center"><img src="images/interrupts832.jpg"/></div>
+<div style="text-align:center"><img src="https://github.com/YuviniVelasquez/line_detecting_mcu_motorized_vehicle/blob/main/images/interrupts832.jpg"/></div>
 <div style="text-align:center">Serial Interrupt Flow Chart</div>
 
 
-<div style="text-align:center"><img src="images/interrupts833.jpg"/></div>
+<div style="text-align:center"><img src="https://github.com/YuviniVelasquez/line_detecting_mcu_motorized_vehicle/blob/main/images/interrupts833.jpg"/></div>
 <div style="text-align:center">Toggle Baud Rate Flow Chart</div>
 
 
 ###    4. IOT <a name="flowiot84"></a>
 ###        - IOT Configuration <a name="iotconf84"></a>
 
-<div style="text-align:center"><img src="images/iotconfig841.jpg"/></div>
+<div style="text-align:center"><img src="https://github.com/YuviniVelasquez/line_detecting_mcu_motorized_vehicle/blob/main/images/iotconfig841.jpg"/></div>
 <div style="text-align:center">IOT Configuration Flow Chart</div>
 
 ###        - IOT Command Type <a name="iotct84"></a>
 
-<div style="text-align:center"><img src="images/iotconfig842.jpg"/></div>
+<div style="text-align:center"><img src="https://github.com/YuviniVelasquez/line_detecting_mcu_motorized_vehicle/blob/main/images/iotconfig842.jpg"/></div>
 <div style="text-align:center">IOT Command Call Flow Chart</div>
 
 ###        - IOT Command Interval <a name="iotci84"></a>
 
-<div style="text-align:center"><img src="images/iotconfig843.jpg"/></div>
+<div style="text-align:center"><img src="https://github.com/YuviniVelasquez/line_detecting_mcu_motorized_vehicle/blob/main/images/iotconfig843.jpg"/></div>
 <div style="text-align:center">IOT COmmand interval</div>
 
 ###    5. Transmit Signal <a name="transmitsignal85"></a>
 
 
-<div style="text-align:center"><img src="images/transmitsignal85.jpg"/></div>
+<div style="text-align:center"><img src="https://github.com/YuviniVelasquez/line_detecting_mcu_motorized_vehicle/blob/main/images/transmitsignal85.jpg"/></div>
 <div style="text-align:center">Transmit Signal Flow Chart</div>
 
 ###    6. Line Detection Course Execution <a name="linecourse86"></a>
 
-<div style="text-align:center"><img src="images/courseexecution86.jpg"/></div>
+<div style="text-align:center"><img src="https://github.com/YuviniVelasquez/line_detecting_mcu_motorized_vehicle/blob/main/images/courseexecution86.jpg"/></div>
 <div style="text-align:center">Line Course Execution Flow Chart</div>
 
 ## 9. Conclusion <a name="conclusion"></a>
