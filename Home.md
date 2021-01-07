@@ -3,7 +3,7 @@
 ## An Embedded Systems project with an Extreme Learning Curve
 <table>
   <tr>
-    <td><img src="images/IMG_5400.jpg" width=450></td>
+    <td><img src="https://github.com/YuviniVelasquez/line_detecting_mcu_motorized_vehicle/blob/main/images/IMG_5400.jpg" width=450></td>
     <td><img src="images/IMG_5403.jpg" width=450 ></td>
   </tr>
   <tr style="text-align:center">
