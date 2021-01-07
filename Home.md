@@ -125,7 +125,7 @@ The communication between the control board and external devices will be done th
 ### 6. IOT Module <a name="iotmodule36"></a>
 An IOT module is implemented to communicate and control the vehicle wirelessly. The IOT will be reset and setup accordingly at the start of every vehicle run. Additionally, the IOT will communicate to the control board the IP address assigned and the control board will process and display this IP. The IOT will receive a string of characters from a wireless network and will transmit it to the control board. The control board will parse the string and apply commands according to the parsed information.
 
-<div style="text-align:center"><img src="https://github.com/YuviniVelasquez/line_detecting_mcu_motorized_vehicle/blob/main/images/iot36.jpg"/></div>
+<div style="text-align:center"><img src="https://github.com/YuviniVelasquez/line_detecting_mcu_motorized_vehicle/blob/main/images/oit36.jpg"/></div>
 <div style="text-align:center">IOT Module Block Diagram</div>
 
 ## 4. Hardware <a name="hardware"></a>
