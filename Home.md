@@ -370,7 +370,7 @@ The Black line course software is what will control the navigation system as to 
 ###        - IOT Command Interval <a name="iotci84"></a>
 
 <div style="text-align:center"><img src="https://github.com/YuviniVelasquez/line_detecting_mcu_motorized_vehicle/blob/main/images/iotconfig843.jpg"/></div>
-<div style="text-align:center">IOT COmmand interval</div>
+<div style="text-align:center">IOT Command interval</div>
 
 ###    5. Transmit Signal <a name="transmitsignal85"></a>
 
